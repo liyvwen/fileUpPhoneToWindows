@@ -1,0 +1,94 @@
+# ============================================================
+# 系统 / 编辑器临时文件
+# ============================================================
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+*.iml
+.vscode/*
+!.vscode/settings.json
+
+# ============================================================
+# 日志与临时目录
+# ============================================================
+*.log
+/tmp/
+
+# ============================================================
+# CMake / 桌面端（desktop）构建产物
+# ============================================================
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+.ninja_deps
+.ninja_log
+*.ninja
+*_autogen/
+.autogen/
+install_manifest.txt
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.o
+*.dll
+*.lib
+*.exp
+*.a
+*.so
+*.so.*
+*.dylib
+*.dSYM/
+*.out
+
+# ============================================================
+# Gradle / Android 构建产物与本机配置
+# ============================================================
+.gradle/
+local.properties
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.hprof
+output-metadata.json
+lint-results*
+lint-intermediates/
+
+# 签名文件属于密钥，禁止入库
+*.jks
+*.keystore
+*.p12
+
+# ============================================================
+# Xcode / iOS
+# ============================================================
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+
+# Swift Package Manager（如需锁定依赖版本，可删除 Package.resolved 这行）
+.build/
+Packages/
+Package.resolved
